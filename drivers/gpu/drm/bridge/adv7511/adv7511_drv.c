@@ -782,7 +782,7 @@ static int adv7511_connector_init(struct adv7511 *adv)
  */
 
 static void adv7511_bridge_atomic_pre_enable(struct drm_bridge *bridge,
-					 struct drm_atomic_state *state)
+					 struct drm_atomic_commit *state)
 {
 	struct adv7511 *adv = bridge_to_adv7511(bridge);
 
@@ -828,7 +828,7 @@ static void adv7511_bridge_atomic_disable(struct drm_bridge *bridge,
 }
 
 static void adv7511_bridge_atomic_post_disable(struct drm_bridge *bridge,
-					  struct drm_atomic_state *state)
+					  struct drm_atomic_commit *state)
 {
 	struct adv7511 *adv = bridge_to_adv7511(bridge);
 
